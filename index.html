@@ -1,0 +1,699 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Emily Ryan | Creative Portfolio</title>
+
+    <!-- Google Fonts -->
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap"
+          rel="stylesheet">
+
+    <!-- Stylesheet -->
+
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- JavaScript -->
+
+    <script src="script.js" defer></script>
+
+</head>
+
+<body>
+
+    <!-- Interactive Canvas -->
+
+    <canvas id="dreamCanvas" aria-hidden="true"></canvas>
+
+
+    <!-- Navigation -->
+
+    <header class="navbar">
+
+        <a href="#home" class="logo">
+            Emily Ryan ✧
+        </a>
+
+        <nav class="nav-links">
+
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#projects">Projects</a>
+            <a href="#skills">Skills</a>
+            <a href="#contact">Contact</a>
+
+        </nav>
+
+    </header>
+
+
+    <!-- Homepage -->
+
+    <section id="home" class="hero">
+
+        <div class="hero-content">
+
+            <p class="eyebrow">
+                WELCOME TO MY CREATIVE WORLD
+            </p>
+
+            <h1>Emily Ryan</h1>
+
+            <h2>Where Art Meets Technology</h2>
+
+            <p>
+                Exploring the connection between art,
+                technology, nature, and interactive
+                digital experiences.
+            </p>
+
+            <a href="#projects" class="dream-button">
+                Explore My World ✧
+            </a>
+
+        </div>
+
+        <div class="scroll-indicator">
+            ↓
+        </div>
+
+    </section>
+
+
+    <!-- About Me -->
+
+    <section id="about" class="section">
+
+        <div class="glass-panel about-container">
+
+            <div class="about-image">
+
+                <img src="images/profile.jpg"
+                     alt="Emily Ryan holding her dog">
+
+            </div>
+
+            <div class="about-text">
+
+                <p class="eyebrow">A LITTLE ABOUT ME</p>
+
+                <h2>Meet the Artist</h2>
+
+                <p>
+                    Hi! I'm Emily Ryan, a multidisciplinary
+                    artist and Kinetic Imaging student at
+                    Virginia Commonwealth University.
+                </p>
+
+                <p>
+                    My creative interests include animation,
+                    immersive experiences, interactive media,
+                    digital illustration, and visual storytelling.
+                </p>
+
+                <p>
+                    Through creative coding, I enjoy combining
+                    traditional artistic ideas with technology
+                    to create meaningful and engaging digital
+                    experiences.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Projects -->
+
+    <section id="projects" class="section">
+
+        <div class="section-heading">
+
+            <p class="eyebrow">EXPLORE MY WORK</p>
+
+            <h2>My Creative Universe</h2>
+
+            <p>
+                A collection of interactive experiences,
+                creative coding projects, games, and
+                multimedia experiments.
+            </p>
+
+        </div>
+
+
+        <!-- Project Filters -->
+
+        <div class="filter-buttons">
+
+            <button class="filter-btn active"
+                    data-filter="all">
+                All Projects
+            </button>
+
+            <button class="filter-btn"
+                    data-filter="interactive">
+                Interactive
+            </button>
+
+            <button class="filter-btn"
+                    data-filter="games">
+                Games
+            </button>
+
+            <button class="filter-btn"
+                    data-filter="multimedia">
+                Multimedia
+            </button>
+
+        </div>
+
+
+        <!-- Project Gallery -->
+
+        <div class="project-grid">
+
+
+            <!-- PROJECT 1: PIANO -->
+
+            <article class="project-card"
+                     data-category="interactive">
+
+                <img src="images/piano.png"
+                     alt="Pastel Piano project">
+
+                <div class="project-info">
+
+                    <span class="project-tag">
+                        Interactive
+                    </span>
+
+                    <h3>Pastel Piano</h3>
+
+                    <p>
+                        A playable digital piano with
+                        pastel colors and interactive
+                        musical controls.
+                    </p>
+
+                    <button class="project-button"
+                            data-project="piano">
+                        Explore Project ✧
+                    </button>
+
+                </div>
+
+            </article>
+
+
+            <!-- PROJECT 2: LYRICS -->
+
+            <article class="project-card"
+                     data-category="interactive">
+
+                <img src="images/lyrics.png"
+                     alt="Pink Lyric Studio project">
+
+                <div class="project-info">
+
+                    <span class="project-tag">
+                        Interactive
+                    </span>
+
+                    <h3>Pink Lyric Studio</h3>
+
+                    <p>
+                        A music-inspired application
+                        for searching songs and
+                        discovering lyrics.
+                    </p>
+
+                    <button class="project-button"
+                            data-project="lyrics">
+                        Explore Project ✧
+                    </button>
+
+                </div>
+
+            </article>
+
+
+            <!-- PROJECT 3: INSECTS -->
+
+            <article class="project-card"
+                     data-category="games">
+
+                <img src="images/insects.png"
+                     alt="Nature Explorer insect game">
+
+                <div class="project-info">
+
+                    <span class="project-tag">
+                        Games
+                    </span>
+
+                    <h3>Nature Explorer</h3>
+
+                    <p>
+                        A nature-inspired adventure
+                        where players collect insects
+                        and complete a catching challenge.
+                    </p>
+
+                    <button class="project-button"
+                            data-project="insects">
+                        Explore Project ✧
+                    </button>
+
+                </div>
+
+            </article>
+
+
+            <!-- PROJECT 4: CANVAS -->
+
+            <article class="project-card"
+                     data-category="interactive">
+
+                <img src="images/tunnel.png"
+                     alt="Neon Infinity Tunnel artwork">
+
+                <div class="project-info">
+
+                    <span class="project-tag">
+                        Interactive
+                    </span>
+
+                    <h3>Neon Infinity Tunnel</h3>
+
+                    <p>
+                        An experimental Canvas artwork
+                        featuring glowing geometry,
+                        movement, and interactive particles.
+                    </p>
+
+                    <button class="project-button"
+                            data-project="tunnel">
+                        Explore Project ✧
+                    </button>
+
+                </div>
+
+            </article>
+
+
+            <!-- PROJECT 5: VIDEO PLAYER -->
+
+            <article class="project-card"
+                     data-category="multimedia">
+
+                <img src="images/video.png"
+                     alt="Custom Video Player project">
+
+                <div class="project-info">
+
+                    <span class="project-tag">
+                        Multimedia
+                    </span>
+
+                    <h3>Custom Video Player</h3>
+
+                    <p>
+                        A personalized video player
+                        featuring custom playback
+                        controls and progress tracking.
+                    </p>
+
+                    <button class="project-button"
+                            data-project="video">
+                        Explore Project ✧
+                    </button>
+
+                </div>
+
+            </article>
+
+
+            <!-- PROJECT 6: SPACE GAME -->
+
+            <article class="project-card"
+                     data-category="games">
+
+                <img src="images/space.png"
+                     alt="Space Game project">
+
+                <div class="project-info">
+
+                    <span class="project-tag">
+                        Games
+                    </span>
+
+                    <h3>Space Game</h3>
+
+                    <p>
+                        An interactive space adventure
+                        featuring enemies, scoring,
+                        and keyboard controls.
+                    </p>
+
+                    <button class="project-button"
+                            data-project="space">
+                        Explore Project ✧
+                    </button>
+
+                </div>
+
+            </article>
+
+
+            <!-- PROJECT 7: MUSIC PLAYER -->
+
+            <article class="project-card"
+                     data-category="multimedia">
+
+                <img src="images/music.png"
+                     alt="Music Player project">
+
+                <div class="project-info">
+
+                    <span class="project-tag">
+                        Multimedia
+                    </span>
+
+                    <h3>Music Player</h3>
+
+                    <p>
+                        A custom digital music player
+                        exploring audio playback and
+                        interactive multimedia controls.
+                    </p>
+
+                    <button class="project-button"
+                            data-project="music">
+                        Explore Project ✧
+                    </button>
+
+                </div>
+
+            </article>
+
+
+            <!-- PROJECT 8: SOUND BOARD -->
+
+            <article class="project-card"
+                     data-category="interactive">
+
+                <img src="images/soundboard.png"
+                     alt="Sound Board project">
+
+                <div class="project-info">
+
+                    <span class="project-tag">
+                        Interactive
+                    </span>
+
+                    <h3>Sound Board</h3>
+
+                    <p>
+                        An interactive audio experience
+                        where users trigger different
+                        sounds through clickable buttons.
+                    </p>
+
+                    <button class="project-button"
+                            data-project="soundboard">
+                        Explore Project ✧
+                    </button>
+
+                </div>
+
+            </article>
+
+
+            <!-- PROJECT 9: TERRARIUM -->
+
+            <article class="project-card"
+                     data-category="interactive">
+
+                <img src="images/terrarium.png"
+                     alt="Virtual Terrarium project">
+
+                <div class="project-info">
+
+                    <span class="project-tag">
+                        Interactive
+                    </span>
+
+                    <h3>Virtual Terrarium</h3>
+
+                    <p>
+                        A miniature digital environment
+                        where users can arrange plants
+                        using drag-and-drop interaction.
+                    </p>
+
+                    <button class="project-button"
+                            data-project="terrarium">
+                        Explore Project ✧
+                    </button>
+
+                </div>
+
+            </article>
+
+
+            <!-- PROJECT 10: JOKES AND GUESSING -->
+
+            <article class="project-card"
+                     data-category="games">
+
+                <img src="images/jokes.png"
+                     alt="Jokes and Guessing Game project">
+
+                <div class="project-info">
+
+                    <span class="project-tag">
+                        Games
+                    </span>
+
+                    <h3>Jokes &amp; Guessing Game</h3>
+
+                    <p>
+                        A playful application combining
+                        humorous jokes with an interactive
+                        number guessing challenge.
+                    </p>
+
+                    <button class="project-button"
+                            data-project="jokes">
+                        Explore Project ✧
+                    </button>
+
+                </div>
+
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- Skills -->
+
+    <section id="skills" class="section">
+
+        <div class="section-heading">
+
+            <p class="eyebrow">MY CREATIVE TOOLKIT</p>
+
+            <h2>Skills &amp; Technologies</h2>
+
+            <p>
+                Combining artistic expression
+                with digital innovation.
+            </p>
+
+        </div>
+
+       
+<div class="skills-grid">
+
+    <div class="skill-card">
+        <span class="skill-icon">💻</span>
+        <span>HTML</span>
+    </div>
+
+    <div class="skill-card">
+        <span class="skill-icon">🎨</span>
+        <span>CSS</span>
+    </div>
+
+    <div class="skill-card">
+        <span class="skill-icon">⚡</span>
+        <span>JavaScript</span>
+    </div>
+
+    <div class="skill-card">
+        <span class="skill-icon">🖌️</span>
+        <span>Canvas API</span>
+    </div>
+
+    <div class="skill-card">
+        <span class="skill-icon">🎬</span>
+        <span>Video Editing</span>
+    </div>
+
+    <div class="skill-card">
+        <span class="skill-icon">🦋</span>
+        <span>Animation</span>
+    </div>
+
+    <div class="skill-card">
+        <span class="skill-icon">🎧</span>
+        <span>Audio Editing</span>
+    </div>
+
+    <div class="skill-card">
+        <span class="skill-icon">✏️</span>
+        <span>Digital Illustration</span>
+    </div>
+
+</div>
+
+
+
+    <!-- Contact -->
+
+    <section id="contact" class="section">
+
+        <div class="glass-panel contact-panel">
+
+            <p class="eyebrow">LET'S CONNECT</p>
+
+            <h2>Thank You for Visiting My World</h2>
+
+            <p>
+                I'm always interested in exploring
+                new creative opportunities, collaborations,
+                and interactive experiences.
+            </p>
+
+           <button id="copyEmail" class="dream-button">
+    Copy Email Address ✧
+</button>
+
+<p id="emailStatus" aria-live="polite"></p>">
+
+
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- Project Preview Popup -->
+
+    <dialog id="projectModal" class="project-modal">
+
+        <div class="modal-content">
+
+            <button id="closeModal"
+                    class="close-modal"
+                    aria-label="Close project preview">
+
+                ×
+
+            </button>
+
+            <img id="modalImage"
+                 alt="Project preview">
+
+            <h2 id="modalTitle"></h2>
+
+            <p id="modalDescription"></p>
+
+            <a id="modalLink"
+               class="dream-button"
+               target="_blank"
+               rel="noopener noreferrer">
+
+                Launch Project ✧
+
+            </a>
+
+        </div>
+
+    </dialog>
+
+
+    <!-- Back to Top -->
+
+    <button id="backToTop"
+            aria-label="Back to top"
+            hidden>
+
+        ↑
+
+    </button>
+
+
+    <!-- Footer -->
+
+    <footer>
+
+        <p>
+            © 2026 Emily Ryan |
+            Created with imagination &amp; code ♡
+        </p>
+
+    </footer>
+
+</body>
+
+</html>
+
+<!-- Ambient Background Music -->
+
+<audio id="ambientMusic" loop preload="none">
+    <source src="audio/ambient.mp3" type="audio/mpeg">
+</audio>
+
+<!-- Floating Music Control -->
+
+<button id="musicToggle"
+        class="music-toggle"
+        aria-label="Play background music"
+        aria-pressed="false">
+
+    <span id="musicIcon">♫</span>
+
+    <span class="music-info">
+
+        <span class="music-title">
+            Enchanted Melodies
+        </span>
+
+        <span id="musicStatus">
+            Music Off
+        </span>
+
+    </span>
+
+</button>

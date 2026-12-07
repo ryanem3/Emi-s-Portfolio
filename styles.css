@@ -1,0 +1,1041 @@
+
+/* ========================================
+   EMILY RYAN — CREATIVE WORLD
+   Immersive Portfolio
+======================================== */
+
+/* Color Palette */
+
+:root {
+    --blush: #fff0f6;
+    --pink: #f5b8d5;
+    --lavender: #d5c5f2;
+    --sage: #b8dcc8;
+    --purple: #8b6ca8;
+    --dark: #51405e;
+    --white: #ffffff;
+}
+
+/* Reset */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 100px;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: var(--dark);
+    background: linear-gradient(
+        135deg,
+        #fff0f6,
+        #f5d5e8,
+        #d5c5f2,
+        #e0f2e9
+    );
+    background-attachment: fixed;
+    line-height: 1.8;
+    overflow-x: hidden;
+}
+
+h1, h2, h3 {
+    font-family: 'Playfair Display', serif;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button {
+    font-family: inherit;
+    cursor: pointer;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+/* ========================================
+   ANIMATED CANVAS
+======================================== */
+
+#dreamCanvas {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 2;
+}
+
+/* ========================================
+   NAVIGATION
+======================================== */
+
+header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 100;
+
+    background: rgba(255, 240, 246, 0.65);
+    backdrop-filter: blur(18px);
+
+    border-bottom: 1px solid rgba(255, 255, 255, 0.6);
+}
+
+.navbar {
+    max-width: 1400px;
+    margin: auto;
+    padding: 20px 6%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    font-weight: 700;
+    color: var(--purple);
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+
+.nav-links a {
+    font-size: 14px;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: #c66c9b;
+}
+
+/* ========================================
+   HERO — ENTER MY WORLD
+======================================== */
+
+.hero {
+    position: relative;
+    min-height: 100vh;
+    padding: 140px 25px 100px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+
+    background-image:
+        linear-gradient(
+            rgba(255, 240, 246, 0.3),
+            rgba(213, 197, 242, 0.4)
+        ),
+        url('images/dreamworld.jpg');
+
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 3;
+
+    max-width: 850px;
+    padding: 55px 45px;
+
+    background: rgba(255, 255, 255, 0.35);
+    backdrop-filter: blur(12px);
+
+    border: 1px solid rgba(255, 255, 255, 0.7);
+    border-radius: 40px;
+
+    box-shadow: 0 20px 80px rgba(81, 64, 94, 0.12);
+
+    animation: entrance 1.5s ease both;
+}
+
+.eyebrow {
+    font-size: 12px;
+    letter-spacing: 4px;
+    font-weight: 500;
+    color: var(--purple);
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: clamp(60px, 10vw, 125px);
+    line-height: 1.2;
+    margin-bottom: 15px;
+
+    color: var(--dark);
+
+    text-shadow: 0 0 35px rgba(255, 255, 255, 0.9);
+}
+
+.hero h2 {
+    font-size: clamp(24px, 4vw, 38px);
+    font-weight: 400;
+    margin-bottom: 20px;
+}
+
+.hero-description {
+    max-width: 580px;
+    margin: 0 auto 35px;
+    font-size: 16px;
+}
+
+/* Dream Buttons */
+
+.dream-button {
+    display: inline-block;
+    padding: 15px 32px;
+
+    background: linear-gradient(
+        120deg,
+        #e9a8cc,
+        #bca5e6
+    );
+
+    color: #40304f;
+    border: 1px solid rgba(255, 255, 255, 0.7);
+    border-radius: 50px;
+
+    font-size: 14px;
+    font-weight: 500;
+
+    box-shadow: 0 8px 30px rgba(139, 108, 168, 0.25);
+
+    transition: transform 0.4s, box-shadow 0.4s;
+}
+
+.dream-button:hover {
+    transform: translateY(-5px) scale(1.04);
+
+    box-shadow:
+        0 12px 40px rgba(139, 108, 168, 0.4),
+        0 0 25px rgba(255, 255, 255, 0.8);
+}
+
+/* Scroll Indicator */
+
+.scroll-indicator {
+    position: absolute;
+    bottom: 30px;
+    left: 50%;
+    transform: translateX(-50%);
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.scroll-indicator span:last-child {
+    font-size: 25px;
+    animation: bounce 2s infinite;
+}
+
+/* ========================================
+   GENERAL SECTIONS
+======================================== */
+
+.section {
+    position: relative;
+    z-index: 3;
+
+    max-width: 1300px;
+    margin: auto;
+    padding: 100px 6%;
+}
+
+.section-heading {
+    text-align: center;
+    max-width: 750px;
+    margin: 0 auto 45px;
+}
+
+.section-heading h2,
+.about-text h2,
+.contact-panel h2 {
+    font-size: clamp(32px, 5vw, 55px);
+    margin-bottom: 20px;
+    line-height: 1.3;
+}
+
+/* Glass Effect */
+
+.glass-panel {
+    background: rgba(255, 255, 255, 0.4);
+    backdrop-filter: blur(16px);
+
+    border: 1px solid rgba(255, 255, 255, 0.8);
+    border-radius: 35px;
+
+    padding: 45px;
+
+    box-shadow: 0 15px 50px rgba(81, 64, 94, 0.1);
+}
+
+/* ========================================
+   ABOUT ME
+======================================== */
+
+.about-container {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: 50px;
+    align-items: center;
+}
+
+.about-image img {
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+
+    border-radius: 45% 45% 20% 20%;
+
+    border: 6px solid rgba(255, 255, 255, 0.7);
+
+    box-shadow: 0 15px 40px rgba(139, 108, 168, 0.2);
+
+    animation: floating 6s ease-in-out infinite;
+}
+
+.about-text p {
+    margin-bottom: 18px;
+}
+
+/* ========================================
+   PROJECT FILTERS
+======================================== */
+
+.filter-buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 40px;
+}
+
+.filter-btn {
+    padding: 12px 24px;
+
+    border: 1px solid rgba(255, 255, 255, 0.9);
+    border-radius: 30px;
+
+    background: rgba(255, 255, 255, 0.45);
+    color: var(--dark);
+
+    transition: 0.3s ease;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+    background: var(--lavender);
+    box-shadow: 0 5px 20px rgba(139, 108, 168, 0.2);
+    transform: translateY(-3px);
+}
+
+/* ========================================
+   PROJECT GALLERY
+======================================== */
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 30px;
+}
+
+.project-card {
+    background: rgba(255, 255, 255, 0.45);
+    backdrop-filter: blur(12px);
+
+    border: 1px solid rgba(255, 255, 255, 0.8);
+    border-radius: 28px;
+
+    overflow: hidden;
+
+    box-shadow: 0 12px 35px rgba(81, 64, 94, 0.1);
+
+    transition: transform 0.4s, box-shadow 0.4s;
+}
+
+.project-card:hover {
+    transform: translateY(-12px);
+
+    box-shadow:
+        0 20px 50px rgba(139, 108, 168, 0.25),
+        0 0 25px rgba(255, 255, 255, 0.8);
+}
+
+.project-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    background: var(--lavender);
+}
+
+.project-info {
+    padding: 25px;
+}
+
+.project-tag {
+    display: inline-block;
+
+    font-size: 10px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+
+    background: var(--blush);
+    padding: 5px 12px;
+    border-radius: 20px;
+
+    margin-bottom: 12px;
+}
+
+.project-info h3 {
+    font-size: 26px;
+    margin-bottom: 10px;
+}
+
+.project-info p {
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.project-button {
+    background: transparent;
+    border: 1px solid var(--purple);
+    border-radius: 30px;
+
+    color: var(--dark);
+    padding: 10px 20px;
+
+    transition: 0.3s ease;
+}
+
+.project-button:hover {
+    background: var(--lavender);
+    transform: translateY(-3px);
+}
+
+.project-card.hidden {
+    display: none;
+}
+
+/* ========================================
+   CREATIVE TOOLBOX
+======================================== */
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.skill-card {
+    background: rgba(255, 255, 255, 0.45);
+
+    border: 1px solid rgba(255, 255, 255, 0.9);
+    border-radius: 25px;
+
+    padding: 35px 15px;
+    text-align: center;
+
+    box-shadow: 0 10px 25px rgba(81, 64, 94, 0.08);
+
+    transition: 0.4s ease;
+}
+
+.skill-card:hover {
+    transform: translateY(-8px) rotate(-2deg);
+    background: var(--blush);
+
+    box-shadow: 0 15px 35px rgba(139, 108, 168, 0.2);
+}
+
+/* ========================================
+   CONTACT
+======================================== */
+
+.contact-panel {
+    text-align: center;
+    padding: 70px 35px;
+}
+
+.contact-panel p {
+    max-width: 650px;
+    margin: 0 auto 25px;
+}
+
+/* ========================================
+   PROJECT POPUP
+======================================== */
+
+.project-modal {
+    position: fixed;
+    margin: auto;
+
+    width: min(650px, 90vw);
+    max-height: 90vh;
+
+    border: 1px solid white;
+    border-radius: 30px;
+
+    background: #fff5fa;
+    color: var(--dark);
+
+    padding: 30px;
+    overflow-y: auto;
+
+    box-shadow: 0 20px 80px rgba(81, 64, 94, 0.3);
+}
+
+.project-modal::backdrop {
+    background: rgba(81, 64, 94, 0.45);
+    backdrop-filter: blur(8px);
+}
+
+.modal-content {
+    position: relative;
+    text-align: center;
+}
+
+.modal-content img {
+    width: 100%;
+    max-height: 320px;
+    object-fit: cover;
+
+    border-radius: 20px;
+    margin-bottom: 25px;
+}
+
+.modal-content h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.modal-content p {
+    margin-bottom: 25px;
+}
+
+.close-modal {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+
+    width: 40px;
+    height: 40px;
+
+    background: white;
+    color: var(--dark);
+
+    border: none;
+    border-radius: 50%;
+
+    font-size: 25px;
+}
+
+/* ========================================
+   BACK TO TOP
+======================================== */
+
+#backToTop {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    z-index: 90;
+
+    width: 50px;
+    height: 50px;
+
+    border: 1px solid white;
+    border-radius: 50%;
+
+    background: var(--lavender);
+    color: var(--dark);
+
+    font-size: 24px;
+
+    box-shadow: 0 5px 25px rgba(81, 64, 94, 0.2);
+}
+
+/* ========================================
+   FOOTER
+======================================== */
+
+footer {
+    position: relative;
+    z-index: 3;
+
+    text-align: center;
+    padding: 35px 20px;
+
+    background: rgba(255, 255, 255, 0.3);
+
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+
+/* ========================================
+   ANIMATIONS
+======================================== */
+
+@keyframes entrance {
+    from {
+        opacity: 0;
+        transform: translateY(35px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes floating {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+@keyframes bounce {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(8px);
+    }
+}
+
+/* Keyboard Accessibility */
+
+:focus-visible {
+    outline: 3px solid var(--purple);
+    outline-offset: 5px;
+}
+
+/* ========================================
+   RESPONSIVE DESIGN
+======================================== */
+
+@media (max-width: 950px) {
+
+    .project-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .skills-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .about-container {
+        gap: 30px;
+    }
+}
+
+@media (max-width: 650px) {
+
+    .navbar {
+        flex-direction: column;
+        padding: 12px;
+        gap: 8px;
+    }
+
+    .nav-links {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+    }
+
+    .hero {
+        background-attachment: scroll;
+        padding-top: 170px;
+    }
+
+    .hero-content {
+        padding: 35px 20px;
+    }
+
+    .eyebrow {
+        letter-spacing: 2px;
+    }
+
+    .section {
+        padding: 65px 5%;
+    }
+
+    .about-container,
+    .project-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about-image {
+        max-width: 260px;
+        margin: auto;
+    }
+
+    .glass-panel {
+        padding: 25px;
+    }
+
+    .project-card img {
+        height: 240px;
+    }
+
+    .skills-grid {
+        gap: 12px;
+    }
+
+    .skill-card {
+        padding: 25px 10px;
+        font-size: 13px;
+    }
+}
+
+/* Reduced Motion Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+
+    .hero {
+        background-attachment: scroll;
+    }
+}
+
+/* ========================================
+   ENHANCED IMMERSIVE EXPERIENCE
+======================================== */
+
+/* Bring animated particles to the foreground */
+
+#dreamCanvas {
+    z-index: 10;
+    pointer-events: none;
+}
+
+
+/* ========================================
+   IMPROVED SCROLL REVEAL
+======================================== */
+
+.reveal {
+    opacity: 0;
+    translate: 0 65px;
+
+    transition:
+        opacity 1.2s ease,
+        translate 1.2s ease,
+        transform 0.4s ease,
+        box-shadow 0.4s ease;
+}
+
+.reveal.visible {
+    opacity: 1;
+    translate: 0 0;
+}
+
+
+/* Staggered project card animations */
+
+.project-card.reveal:nth-child(3n + 1) {
+    transition-delay: 0s;
+}
+
+.project-card.reveal:nth-child(3n + 2) {
+    transition-delay: 0.15s;
+}
+
+.project-card.reveal:nth-child(3n + 3) {
+    transition-delay: 0.3s;
+}
+
+
+/* Keep the project card hover effect */
+
+.project-card.reveal.visible:hover {
+    transform: translateY(-12px);
+}
+
+
+/* Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .reveal,
+    .reveal.visible {
+        opacity: 1;
+        translate: none;
+        transition: none !important;
+    }
+}
+
+/* ========================================
+   AMBIENT MUSIC CONTROL
+======================================== */
+
+.music-toggle {
+    position: fixed;
+    bottom: 25px;
+    left: 25px;
+
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    padding: 12px 20px;
+
+    background: rgba(255, 240, 246, 0.9);
+
+    backdrop-filter: blur(15px);
+
+    border: 1px solid rgba(255, 255, 255, 0.8);
+    border-radius: 50px;
+
+    color: #755782;
+
+    font-family: "Poppins", sans-serif;
+
+    box-shadow: 0 5px 25px rgba(139, 108, 168, 0.2);
+
+    cursor: pointer;
+
+    z-index: 95;
+
+    transition: all 0.3s ease;
+}
+
+.music-toggle:hover {
+    transform: translateY(-4px);
+
+    background: #f8dcec;
+
+    box-shadow: 0 8px 30px rgba(139, 108, 168, 0.35);
+}
+
+#musicIcon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 42px;
+    height: 42px;
+
+    border-radius: 50%;
+
+    background: linear-gradient(
+        135deg,
+        #f5b8d5,
+        #d5c5f2
+    );
+
+    font-size: 24px;
+    color: white;
+}
+
+.music-info {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+}
+
+.music-title {
+    font-size: 12px;
+    font-weight: 600;
+}
+
+#musicStatus {
+    font-size: 10px;
+    opacity: 0.75;
+}
+
+/* Glowing effect while music plays */
+
+.music-toggle.playing #musicIcon {
+    animation: musicPulse 2s infinite;
+}
+
+@keyframes musicPulse {
+
+    0%, 100% {
+        box-shadow: 0 0 5px #e8a5cb;
+    }
+
+    50% {
+        box-shadow: 0 0 20px #bba2e8;
+    }
+}
+
+/* Mobile layout */
+
+@media (max-width: 600px) {
+
+    .music-toggle {
+        bottom: 15px;
+        left: 15px;
+        padding: 8px 12px;
+    }
+
+    #musicIcon {
+        width: 35px;
+        height: 35px;
+        font-size: 20px;
+    }
+
+    .music-title {
+        font-size: 10px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .music-toggle.playing #musicIcon {
+        animation: none;
+    }
+}
+
+/* ========================================
+   SKILL CARD ICONS
+======================================== */
+
+.skill-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    gap: 15px;
+    min-height: 150px;
+    padding: 25px 15px;
+
+    transition: transform 0.4s ease,
+                background 0.4s ease,
+                box-shadow 0.4s ease;
+}
+
+.skill-icon {
+    display: block;
+
+    font-size: 38px;
+    line-height: 1.3;
+
+    transition: transform 0.4s ease;
+
+    filter: drop-shadow(
+        0 4px 6px rgba(139, 108, 168, 0.2)
+    );
+}
+
+.skill-card:hover {
+    transform: translateY(-8px);
+
+    background: rgba(255, 255, 255, 0.65);
+
+    box-shadow: 0 10px 25px
+        rgba(139, 108, 168, 0.2);
+}
+
+.skill-card:hover .skill-icon {
+    transform: scale(1.2) rotate(-8deg);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .skill-card,
+    .skill-icon {
+        transition: none;
+    }
+
+    .skill-card:hover,
+    .skill-card:hover .skill-icon {
+        transform: none;
+    }
+}
+
+/* ========================================
+   FINAL PROJECT CARD ALIGNMENT
+======================================== */
+
+.project-grid {
+    align-items: stretch;
+}
+
+.project-card {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.project-card > img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.project-info {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.project-info p {
+    margin-bottom: 20px;
+}
+
+.project-button {
+    margin-top: auto;
+    align-self: flex-start;
+}
+
+
+/* Faster scroll reveal animations */
+
+.reveal {
+    transition-duration: 0.7s;
+}
+
+
+/* Mobile project images */
+
+@media (max-width: 600px) {
+
+    .project-card > img {
+        height: 190px;
+    }
+}
+
